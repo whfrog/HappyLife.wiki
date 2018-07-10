@@ -1,5 +1,5 @@
+``
 // 패턴체크
-`
 import java.util.regex.Pattern;
 
 	char ch=name.charAt(i);
@@ -7,7 +7,6 @@ import java.util.regex.Pattern;
 	if(!Pattern.matches("[가-힝]",ch+"")){	
 		throw new IllegalArgumentException();
 	}
-`
 
 // replace, 대소문자 변환
 originalStr=originalStr.replaceAll(" ","").toLowerCase();
