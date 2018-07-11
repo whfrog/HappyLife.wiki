@@ -244,9 +244,10 @@
 	    count++;
 	}
 
-// NTILE(4) OVER (ORDER BY a.PostalCode) AS Quartile  
-
-// dense_rank() over (partition by i.locationID order by i.quantity desc) as rank
+// 분석함수 - 순위
+	
+	NTILE(4) OVER (ORDER BY a.PostalCode) AS Quartile  
+	dense_rank() over (partition by i.locationID order by i.quantity desc) as rank
 
 	ROW_NUMBER는 모든 행을 순차적으로 번호 지정합니다.(예: 1, 2, 3, 4, 5) 
 	RANK는 순위 동률에 대해 동일한 숫자 값을 제공합니다.(예: 1, 2, 2, 4, 5)
