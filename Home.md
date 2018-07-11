@@ -233,3 +233,13 @@
 
 	int startTime = Integer.MAX_VALUE;
 	int endTime = Integer.MIN_VALUE;
+
+// 문자패턴 검색
+
+	Pattern p = Pattern.compile(include);
+	Matcher m = p.matcher(input);
+			
+	int count = 0;
+	for(int j = 0; m.find(j); j=m.start()+1) {
+	    count++;
+	}
