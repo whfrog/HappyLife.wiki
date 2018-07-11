@@ -165,15 +165,16 @@
 // strList에 값을 add
 
 	ArrayList<String>orderList=new ArrayList<>(strList);
-			String[] strList = {"a", "b", "c"};
-			ArrayList<String> arrList = new ArrayList<String>();
-			Collections.addAll(arrList, strList);
+
+	String[] strList = {"a", "b", "c"};
+	ArrayList<String> arrList = new ArrayList<String>();
+	Collections.addAll(arrList, strList);
 
 // set to ArrayList
 // 변수를 선언하면서 add
 
 	HashSet<String> set = new HashSet<String>();
-	ArrayList<String> list = new ArrayList<String>();
+	ArrayList<String> list = new ArrayList<String>(set);
 
 // set to ArrayList
 // 전체를 add
@@ -217,17 +218,17 @@
 
 // 2차원 배열 대각선 검색
 
-			for (int diag = 0; diag < matrix.length + matrix.length - 1; diag++) {
-				int x = diag < matrix.length ? (matrix.length - diag - 1) : 0;
-				int y = diag < matrix.length ? 0 : diag - matrix.length + 1;
+	for (int diag = 0; diag < matrix.length + matrix.length - 1; diag++) {
+		int x = diag < matrix.length ? (matrix.length - diag - 1) : 0;
+		int y = diag < matrix.length ? 0 : diag - matrix.length + 1;
 	
-				StringBuffer sb = new StringBuffer();
-				while (x < matrix.length && y < matrix.length) {
-					sb.append(matrix[x][y]);
-					x++;
-					y++;
-				}
-			}
+		StringBuffer sb = new StringBuffer();
+		while (x < matrix.length && y < matrix.length) {
+			sb.append(matrix[x][y]);
+			x++;
+			y++;
+		}
+	}
 
 // 숫자
 
