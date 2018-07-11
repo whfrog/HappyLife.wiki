@@ -252,3 +252,10 @@
 	RANK는 순위 동률에 대해 동일한 숫자 값을 제공합니다.(예: 1, 2, 2, 4, 5)
 	DENSE_RANK는 순위값에 격차가 없이 각 행의 순위를 반환합니다. (예: 1, 2, 2, 3, 4)
 	NTILE은 정렬된 파티션의 행을 지정된 수의 그룹으로 분산시킵니다. 1부터 시작합니다. 
+
+// null 처리
+
+	count(*) null 포함
+	count(columeName) null 제외
+	count(distinct(columeName)) 중복되지 않고 null 제외
+	sum() null 제외
